@@ -1,6 +1,5 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { GoogleGenerativeAI } from "@google/generative-ai";
-import { getEnv } from "@/lib/env";
 import {
   type ConstitutionAIContext,
   getConstitutionContextByArticleNumbers,
@@ -117,9 +116,9 @@ function isConfiguredApiKey(key: string | undefined, minLength = 20): boolean {
 }
 
 export function resolveAskProvider(): AskProvider | null {
-  const preferred = getEnv("AI_PROVIDER")?.toLowerCase();
-  const hasGemini = isConfiguredApiKey(getEnv("GEMINI_API_KEY"), 10);
-  const hasAnthropic = isConfiguredApiKey(getEnv("ANTHROPIC_API_KEY"), 20);
+  const preferred = process.env.AI_PROVIDER?.toLowerCase();
+  const hasGemini = isConfiguredApiKey(process.env.GEMINI_API_KEY, 10);
+  const hasAnthropic = isConfiguredApiKey(process.env.ANTHROPIC_API_KEY, 20);
 
   if (preferred === "gemini" && hasGemini) return "gemini";
   if (preferred === "anthropic" && hasAnthropic) return "anthropic";
@@ -128,32 +127,13 @@ export function resolveAskProvider(): AskProvider | null {
   return null;
 }
 
-export function getAskConfigStatus() {
-  const provider = resolveAskProvider();
-  const retrieval = getEnv("ASK_RETRIEVAL")?.toLowerCase() === "keyword" ? "keyword" : "toc";
-  const geminiKey = getEnv("GEMINI_API_KEY");
-  const anthropicKey = getEnv("ANTHROPIC_API_KEY");
-  return {
-    configured: provider !== null,
-    provider,
-    retrieval,
-    geminiKeySet: isConfiguredApiKey(geminiKey, 10),
-    anthropicKeySet: isConfiguredApiKey(anthropicKey, 20),
-    /** AI Studio keys usually start with AIza; helps spot wrong credential type in hosting UI */
-    geminiKeyFormatHint:
-      geminiKey && !geminiKey.startsWith("AIza")
-        ? "GEMINI_API_KEY is set but does not look like a Google AI Studio key (expected AIza…). Create one at aistudio.google.com/apikey"
-        : undefined,
-  };
-}
-
 function useTocRetrieval(): boolean {
-  return getEnv("ASK_RETRIEVAL")?.toLowerCase() !== "keyword";
+  return process.env.ASK_RETRIEVAL?.toLowerCase() !== "keyword";
 }
 
 /** Lite models first — separate free-tier quotas from gemini-2.0-flash. */
 function geminiModelCandidates(): string[] {
-  const fromEnv = getEnv("GEMINI_MODEL");
+  const fromEnv = process.env.GEMINI_MODEL?.trim();
   const defaults = [
     "gemini-2.0-flash-lite",
     "gemini-2.5-flash-lite",
@@ -187,7 +167,7 @@ function isModelNotFoundError(err: unknown): boolean {
 }
 
 async function callGemini(prompt: string, maxOutputTokens = 1024): Promise<string> {
-  const genAI = new GoogleGenerativeAI(getEnv("GEMINI_API_KEY")!);
+  const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY!);
   const candidates = geminiModelCandidates();
   let lastErr: unknown;
   let lastQuotaErr: unknown;
@@ -233,9 +213,9 @@ async function callGemini(prompt: string, maxOutputTokens = 1024): Promise<strin
 }
 
 async function callAnthropic(prompt: string, maxTokens = 1024): Promise<string> {
-  const client = new Anthropic({ apiKey: getEnv("ANTHROPIC_API_KEY") });
+  const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
   const message = await client.messages.create({
-    model: getEnv("ANTHROPIC_MODEL") || "claude-sonnet-4-20250514",
+    model: process.env.ANTHROPIC_MODEL || "claude-sonnet-4-20250514",
     max_tokens: maxTokens,
     messages: [{ role: "user", content: prompt }],
   });

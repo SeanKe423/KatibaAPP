@@ -90,25 +90,10 @@ export default function KatibaApp({ chapters, dailyFact, faqs }: { chapters: Cha
   const [searchResults, setSearchResults] = useState<Array<{ chapter_num: number; chapter_title: string; article_num: number; article_title: string; excerpt: string }> | null>(null);
   const [searching, setSearching] = useState(false);
   const [expandedTopic, setExpandedTopic] = useState<string | null>(null);
-  const [askConfigWarning, setAskConfigWarning] = useState<string | null>(null);
   const topicPanelRef = useRef<HTMLDivElement>(null);
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => { messagesEndRef.current?.scrollIntoView({ behavior: "smooth" }); }, [messages, asking]);
-
-  useEffect(() => {
-    fetch("/api/constitution/status")
-      .then((r) => r.json())
-      .then((d: { ask?: { configured?: boolean; geminiKeyFormatHint?: string }; hint?: string }) => {
-        if (d.ask?.configured) {
-          setAskConfigWarning(null);
-          return;
-        }
-        const parts = [d.hint, d.ask?.geminiKeyFormatHint].filter(Boolean);
-        setAskConfigWarning(parts.join(" ") || "AI is not configured on the server.");
-      })
-      .catch(() => {});
-  }, []);
 
   useEffect(() => {
     if (!expandedTopic) return;
@@ -140,12 +125,7 @@ export default function KatibaApp({ chapters, dailyFact, faqs }: { chapters: Cha
         body: JSON.stringify({ question }),
       });
       const data = await res.json();
-      if (!res.ok) {
-        const errText = [data.error, data.geminiKeyFormatHint].filter(Boolean).join(" ");
-        setMessages(prev => [...prev, { role: "ai", text: errText || `Request failed (${res.status}).` }]);
-        return;
-      }
-      setMessages(prev => [...prev, { role: "ai", text: data.answer || "Sorry, something went wrong.", refs: data.refs }]);
+      setMessages(prev => [...prev, { role: "ai", text: data.answer || data.error || "Sorry, something went wrong.", refs: data.refs }]);
     } catch {
       setMessages(prev => [...prev, { role: "ai", text: "Unable to connect. Please try again." }]);
     } finally {
@@ -302,23 +282,6 @@ export default function KatibaApp({ chapters, dailyFact, faqs }: { chapters: Cha
           {/* ── ASK ── */}
           {tab === "ask" && (
             <div className="katiba-chat-messages">
-              {askConfigWarning && (
-                <div
-                  role="alert"
-                  style={{
-                    background: "var(--gold-light)",
-                    border: "1px solid #f0d89a",
-                    borderRadius: "var(--radius-md)",
-                    padding: "10px 12px",
-                    fontSize: 12,
-                    lineHeight: 1.5,
-                    color: "#7a6020",
-                  }}
-                >
-                  <i className="ti ti-alert-triangle" style={{ marginRight: 6 }} />
-                  {askConfigWarning}
-                </div>
-              )}
               {messages.map((msg, i) => (
                 <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: msg.role === "user" ? "flex-end" : "flex-start", gap: 4 }}>
                   <div className={`katiba-bubble ${msg.role === "user" ? "bubble-user" : "bubble-ai"}`}

@@ -147,19 +147,9 @@ katiba-app/
 ## Deployment
 
 ### Vercel (recommended)
-
-`.env.local` is **not** uploaded to Vercel. Copy your keys into the dashboard:
-
-1. Vercel → your project → **Settings** → **Environment Variables**
-2. Add at least `GEMINI_API_KEY` (from [Google AI Studio](https://aistudio.google.com/apikey)) — keys usually start with `AIza`
-3. Optional: `AI_PROVIDER=gemini`, `GEMINI_MODEL=gemini-2.0-flash-lite`, `ASK_RETRIEVAL=keyword` (safer on Hobby timeouts)
-4. Check **Production** (and Preview if you want Ask on preview URLs)
-5. **Deployments** → ⋮ on latest → **Redeploy** (required after changing env vars)
-
-Verify after deploy: open `https://your-app.vercel.app/api/constitution/status` — `ask.configured` should be `true`.
-
 ```bash
 npx vercel deploy
+# Set environment variables in the Vercel dashboard
 ```
 
 ### Railway
