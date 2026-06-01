@@ -1,5 +1,8 @@
 import { NextResponse } from "next/server";
-import { askConstitution, resolveAskProvider } from "@/lib/constitution-ask";
+import { askConstitution, getAskConfigStatus, resolveAskProvider } from "@/lib/constitution-ask";
+
+const ASK_NOT_CONFIGURED =
+  "Ask is not configured on the server. In Vercel: Project → Settings → Environment Variables → add GEMINI_API_KEY (from aistudio.google.com/apikey), check Production, then Redeploy. Local .env.local is not deployed.";
 
 export async function POST(req: Request) {
   const { question } = await req.json();
@@ -8,10 +11,11 @@ export async function POST(req: Request) {
   }
 
   if (!resolveAskProvider()) {
+    const status = getAskConfigStatus();
     return NextResponse.json(
       {
-        error:
-          "Ask is not configured. Add GEMINI_API_KEY to .env.local (free tier at aistudio.google.com/apikey) or ANTHROPIC_API_KEY for Claude.",
+        error: ASK_NOT_CONFIGURED,
+        geminiKeyFormatHint: status.geminiKeyFormatHint,
       },
       { status: 503 }
     );
@@ -29,7 +33,7 @@ export async function POST(req: Request) {
     return NextResponse.json(
       {
         error: isAuth
-          ? "Invalid or missing AI API key. Set a real GEMINI_API_KEY in .env.local (from aistudio.google.com/apikey) and restart the dev server."
+          ? "Invalid AI API key on the server. Update GEMINI_API_KEY in your host’s environment variables (use a key from aistudio.google.com/apikey) and redeploy."
           : message,
       },
       { status: isAuth ? 401 : isQuota ? 429 : isNotFound ? 404 : 500 }
