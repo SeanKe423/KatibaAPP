@@ -1,6 +1,7 @@
 import KatibaApp from "@/components/KatibaApp";
 import { DAILY_FACTS, FAQS } from "@/lib/constitution-data";
 import { getChapters } from "@/lib/constitution-service";
+import { Analytics } from '@vercel/analytics/next'; 
 
 export default async function Home() {
   const chapters = await getChapters();
@@ -15,7 +16,7 @@ export default async function Home() {
         chapters={chapters}
         dailyFact={dailyFact}
         faqs={FAQS}
-      />
+      /> <Analytics />
     </main>
   );
 }
