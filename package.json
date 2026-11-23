@@ -8,7 +8,11 @@
     "start": "next start",
     "lint": "next lint",
     "setup-db": "node scripts/setup-db.js",
-    "generate-constitution": "python scripts/generate-constitution-data.py"
+    "generate-constitution": "python scripts/generate-constitution-data.py",
+    "bootstrap-quiz-bank": "node scripts/bootstrap-quiz-bank.js",
+    "validate-quiz-bank": "node scripts/validate-quiz-bank.js",
+    "seed-quiz-bank": "node scripts/seed-quiz-bank.js",
+    "generate-quiz-bank": "python scripts/generate-quiz-bank.py"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.100.1",

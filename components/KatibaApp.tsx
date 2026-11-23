@@ -1,6 +1,9 @@
 "use client";
 import { useState, useRef, useEffect, useMemo } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { QUICK_TOPICS } from "@/lib/quick-topics";
+import ArticleModal, { type ArticleModalData } from "@/components/ArticleModal";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 interface Chapter { chapter_num: number; chapter_title: string; article_count: number; }
@@ -8,75 +11,10 @@ interface Article { article_num: number; article_title: string; content_html: st
 interface DailyFact { fact: string; chap: number; art: number; }
 interface FAQ { q: string; a: string; chap: number; art: number; }
 interface Message { role: "user" | "ai"; text: string; refs?: Array<{ label: string; chap: number; art: number }>; }
-interface ModalData { chapterNum: number; articleNum: number; }
-
-// ─── Article Modal ────────────────────────────────────────────────────────────
-function ArticleModal({ data, onClose }: { data: ModalData; onClose: () => void }) {
-  const [article, setArticle] = useState<(Article & { chapter_num: number; chapter_title: string; expression_date: string; wasAmended: boolean }) | null>(null);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    fetch(`/api/constitution/articles/${data.articleNum}`)
-      .then(r => r.json())
-      .then(d => { setArticle(d); setLoading(false); });
-  }, [data.articleNum]);
-
-  return (
-    <div className="modal-overlay" onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
-      <div className="modal-card">
-        <div style={{ padding: "20px 24px 16px", borderBottom: "1px solid var(--border)" }}>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
-            <div>
-              <div style={{ fontSize: 11, fontWeight: 500, color: "var(--green-mid)", textTransform: "uppercase", letterSpacing: "0.8px", marginBottom: 4 }}>
-                Chapter {data.chapterNum} · Article {data.articleNum}
-              </div>
-              {loading ? (
-                <div style={{ height: 20, width: 200, background: "var(--border)", borderRadius: 4 }} />
-              ) : (
-                <h2 style={{ fontFamily: "var(--font-display)", fontSize: 18, fontWeight: 500, color: "var(--ink)", lineHeight: 1.3 }}>
-                  {article?.article_title}
-                </h2>
-              )}
-            </div>
-            <button type="button" onClick={onClose} style={{ background: "none", border: "none", cursor: "pointer", color: "var(--ink-soft)", padding: "2px", marginLeft: 12, flexShrink: 0 }}>
-              <i className="ti ti-x" style={{ fontSize: 20 }} />
-            </button>
-          </div>
-          {article?.wasAmended && (
-            <div style={{ marginTop: 8, display: "inline-flex", alignItems: "center", gap: 5, background: "var(--gold-light)", color: "var(--gold)", borderRadius: 20, padding: "3px 10px", fontSize: 12, fontWeight: 500 }}>
-              <i className="ti ti-alert-circle" style={{ fontSize: 13 }} /> This article has been amended
-            </div>
-          )}
-        </div>
-        <div style={{ padding: "16px 24px 24px" }}>
-          {loading ? (
-            <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-              {[1,2,3,4].map(i => <div key={i} style={{ height: 14, background: "var(--border)", borderRadius: 4, width: i === 4 ? "60%" : "100%" }} />)}
-            </div>
-          ) : (
-            <>
-              <div className="article-body" dangerouslySetInnerHTML={{ __html: article?.content_html || "" }} />
-              {article?.expression_date && (
-                <div style={{ marginTop: 16, paddingTop: 12, borderTop: "1px solid var(--border)", fontSize: 12, color: "var(--ink-soft)" }}>
-                  Constitution of Kenya, 2010 · Version: {article.expression_date}
-                  <a href="https://new.kenyalaw.org/akn/ke/act/2010/constitution/" target="_blank" rel="noopener noreferrer"
-                    style={{ marginLeft: 10, color: "var(--green-mid)", textDecoration: "none", fontWeight: 500 }}>
-                    View on Kenya Law <i className="ti ti-external-link" style={{ fontSize: 11 }} />
-                  </a>
-                </div>
-              )}
-            </>
-          )}
-        </div>
-      </div>
-    </div>
-  );
-}
-
-// ─── Main App ─────────────────────────────────────────────────────────────────
 export default function KatibaApp({ chapters, dailyFact, faqs }: { chapters: Chapter[]; dailyFact: DailyFact; faqs: FAQ[] }) {
+  const pathname = usePathname();
   const [tab, setTab] = useState<"home" | "ask" | "faq" | "browse">("home");
-  const [modal, setModal] = useState<ModalData | null>(null);
+  const [modal, setModal] = useState<ArticleModalData | null>(null);
   const [expandedChapters, setExpandedChapters] = useState<Set<number>>(new Set());
   const [chapterArticles, setChapterArticles] = useState<Record<number, Article[]>>({});
   const [loadingChapter, setLoadingChapter] = useState<number | null>(null);
@@ -192,6 +130,16 @@ export default function KatibaApp({ chapters, dailyFact, faqs }: { chapters: Cha
               {t}
             </button>
           ))}
+          <Link href="/play" className="katiba-tab-link" style={{
+            flex: 1, padding: "10px 4px", border: "none",
+            borderBottom: pathname?.startsWith("/play") ? "2px solid var(--green-mid)" : "2px solid transparent",
+            background: "none", cursor: "pointer", fontSize: 12, fontWeight: 500,
+            color: pathname?.startsWith("/play") ? "var(--green-mid)" : "var(--ink-soft)",
+            textDecoration: "none", display: "flex", flexDirection: "column", alignItems: "center", gap: 2,
+          }}>
+            <i className="ti ti-device-gamepad-2" style={{ fontSize: 18 }} />
+            Play
+          </Link>
         </div>
 
         {/* Content */}

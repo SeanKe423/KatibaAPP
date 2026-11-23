@@ -1,0 +1,1742 @@
+[
+  {
+    "id": 1,
+    "format": "mcq",
+    "prompt": "Which article lists the fundamental rights and freedoms that belong to every person in Kenya?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 19"
+      },
+      {
+        "id": "b",
+        "text": "Article 10"
+      },
+      {
+        "id": "c",
+        "text": "Article 1"
+      },
+      {
+        "id": "d",
+        "text": "Article 260"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 19 affirms that the Bill of Rights is an integral part of Kenya's democratic state and lists rights and fundamental freedoms.",
+    "article_num": 19,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 2,
+    "format": "tf",
+    "prompt": "Freedom from torture can be limited during a state of emergency.",
+    "options": null,
+    "correct_answer": "false",
+    "explanation": "Article 25 lists rights that cannot be limited under any circumstances, including freedom from torture and cruel treatment.",
+    "article_num": 25,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 3,
+    "format": "mcq",
+    "prompt": "Which article guarantees freedom of movement and the right to leave Kenya?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 39"
+      },
+      {
+        "id": "b",
+        "text": "Article 40"
+      },
+      {
+        "id": "c",
+        "text": "Article 37"
+      },
+      {
+        "id": "d",
+        "text": "Article 12"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 39 provides that every person has the right to freedom of movement and to leave Kenya.",
+    "article_num": 39,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 4,
+    "format": "tf",
+    "prompt": "Every person has the right to a clean and healthy environment.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 42 guarantees every person the right to a clean and healthy environment.",
+    "article_num": 42,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 5,
+    "format": "mcq",
+    "prompt": "Which article protects the right to fair labour practices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 41"
+      },
+      {
+        "id": "b",
+        "text": "Article 43"
+      },
+      {
+        "id": "c",
+        "text": "Article 47"
+      },
+      {
+        "id": "d",
+        "text": "Article 36"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 41 guarantees fair labour practices for every worker and employer.",
+    "article_num": 41,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 6,
+    "format": "mcq",
+    "prompt": "Which article guarantees the right to access information held by the State?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 35"
+      },
+      {
+        "id": "b",
+        "text": "Article 34"
+      },
+      {
+        "id": "c",
+        "text": "Article 33"
+      },
+      {
+        "id": "d",
+        "text": "Article 31"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 35 gives every citizen the right of access to information held by the State.",
+    "article_num": 35,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 7,
+    "format": "tf",
+    "prompt": "The State may deny emergency medical treatment to a person who cannot pay.",
+    "options": null,
+    "correct_answer": "false",
+    "explanation": "Article 43(2) states that a person shall not be denied emergency medical treatment.",
+    "article_num": 43,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 8,
+    "format": "mcq",
+    "prompt": "Which article sets out rights of arrested persons, including the right to remain silent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 49"
+      },
+      {
+        "id": "b",
+        "text": "Article 48"
+      },
+      {
+        "id": "c",
+        "text": "Article 50"
+      },
+      {
+        "id": "d",
+        "text": "Article 47"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 49 lists rights of arrested persons, including being informed of the reason and the right to remain silent.",
+    "article_num": 49,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 9,
+    "format": "mcq",
+    "prompt": "Which article guarantees freedom of the media?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 34"
+      },
+      {
+        "id": "b",
+        "text": "Article 33"
+      },
+      {
+        "id": "c",
+        "text": "Article 35"
+      },
+      {
+        "id": "d",
+        "text": "Article 37"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 34 protects freedom of the media and prohibits the State from exercising control over media content.",
+    "article_num": 34,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 10,
+    "format": "tf",
+    "prompt": "Every child has the right to free and compulsory basic education.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 53(1)(b) guarantees every child the right to free and compulsory basic education.",
+    "article_num": 53,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 11,
+    "format": "mcq",
+    "prompt": "Which article allows a person to go to court when their rights have been violated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 22"
+      },
+      {
+        "id": "b",
+        "text": "Article 23"
+      },
+      {
+        "id": "c",
+        "text": "Article 48"
+      },
+      {
+        "id": "d",
+        "text": "Article 24"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 22 gives every person the right to institute court proceedings when a right has been denied or violated.",
+    "article_num": 22,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 12,
+    "format": "mcq",
+    "prompt": "Which article protects the right to acquire and own property in any part of Kenya?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 40"
+      },
+      {
+        "id": "b",
+        "text": "Article 61"
+      },
+      {
+        "id": "c",
+        "text": "Article 65"
+      },
+      {
+        "id": "d",
+        "text": "Article 62"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 40 guarantees the right to acquire and own property, subject to Article 65 on land.",
+    "article_num": 40,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 13,
+    "format": "tf",
+    "prompt": "All sovereign power belongs to the people of Kenya and is exercised only under the Constitution.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 1 states that all sovereign power belongs to the people and shall be exercised only in accordance with the Constitution.",
+    "article_num": 1,
+    "chapter_num": 1,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 14,
+    "format": "mcq",
+    "prompt": "How many counties does Kenya have under the Constitution?",
+    "options": [
+      {
+        "id": "a",
+        "text": "47"
+      },
+      {
+        "id": "b",
+        "text": "42"
+      },
+      {
+        "id": "c",
+        "text": "50"
+      },
+      {
+        "id": "d",
+        "text": "40"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 176 establishes county governments; the First Schedule lists 47 counties.",
+    "article_num": 176,
+    "chapter_num": 11,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 15,
+    "format": "mcq",
+    "prompt": "Which article describes the objects of devolution?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 174"
+      },
+      {
+        "id": "b",
+        "text": "Article 176"
+      },
+      {
+        "id": "c",
+        "text": "Article 175"
+      },
+      {
+        "id": "d",
+        "text": "Article 177"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 174 sets out the objects of devolution, including democratic self-governance and equitable sharing of resources.",
+    "article_num": 174,
+    "chapter_num": 11,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 16,
+    "format": "tf",
+    "prompt": "The Senate represents the counties and protects their interests.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 96 establishes the Senate to represent the counties and protect their interests.",
+    "article_num": 96,
+    "chapter_num": 8,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 17,
+    "format": "mcq",
+    "prompt": "Who is the head of the national executive in Kenya?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The President"
+      },
+      {
+        "id": "b",
+        "text": "The Prime Minister"
+      },
+      {
+        "id": "c",
+        "text": "The Chief Justice"
+      },
+      {
+        "id": "d",
+        "text": "The Speaker of the National Assembly"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 131 provides that executive authority is vested in the President.",
+    "article_num": 131,
+    "chapter_num": 9,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 18,
+    "format": "mcq",
+    "prompt": "What is the minimum age to run for President of Kenya?",
+    "options": [
+      {
+        "id": "a",
+        "text": "35 years"
+      },
+      {
+        "id": "b",
+        "text": "30 years"
+      },
+      {
+        "id": "c",
+        "text": "40 years"
+      },
+      {
+        "id": "d",
+        "text": "18 years"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 137 requires a presidential candidate to be at least 35 years old on the date of the election.",
+    "article_num": 137,
+    "chapter_num": 9,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 19,
+    "format": "tf",
+    "prompt": "A person may serve as President for more than two terms.",
+    "options": null,
+    "correct_answer": "false",
+    "explanation": "Article 142 limits a person who has served two terms as President from being eligible to stand again.",
+    "article_num": 142,
+    "chapter_num": 9,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 20,
+    "format": "mcq",
+    "prompt": "Which chapter establishes the Judiciary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chapter Ten"
+      },
+      {
+        "id": "b",
+        "text": "Chapter Eight"
+      },
+      {
+        "id": "c",
+        "text": "Chapter Nine"
+      },
+      {
+        "id": "d",
+        "text": "Chapter Eleven"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Chapter Ten (Articles 159–173) establishes the Judiciary and judicial authority.",
+    "article_num": 159,
+    "chapter_num": 10,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 21,
+    "format": "mcq",
+    "prompt": "Which article states that judicial authority is derived from the people?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 159"
+      },
+      {
+        "id": "b",
+        "text": "Article 160"
+      },
+      {
+        "id": "c",
+        "text": "Article 163"
+      },
+      {
+        "id": "d",
+        "text": "Article 165"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 159(1) provides that judicial authority is derived from the people.",
+    "article_num": 159,
+    "chapter_num": 10,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 22,
+    "format": "tf",
+    "prompt": "The Constitution is the supreme law of Kenya and binds all persons and State organs.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 2(1) declares the Constitution the supreme law of the Republic.",
+    "article_num": 2,
+    "chapter_num": 1,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 23,
+    "format": "mcq",
+    "prompt": "Which article guarantees equality before the law and freedom from discrimination?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 27"
+      },
+      {
+        "id": "b",
+        "text": "Article 28"
+      },
+      {
+        "id": "c",
+        "text": "Article 26"
+      },
+      {
+        "id": "d",
+        "text": "Article 29"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 27 guarantees equality before the law and equal protection and benefit of the law.",
+    "article_num": 27,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 24,
+    "format": "mcq",
+    "prompt": "Which article protects the right to life?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 26"
+      },
+      {
+        "id": "b",
+        "text": "Article 25"
+      },
+      {
+        "id": "c",
+        "text": "Article 28"
+      },
+      {
+        "id": "d",
+        "text": "Article 29"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 26 guarantees every person the right to life.",
+    "article_num": 26,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 25,
+    "format": "tf",
+    "prompt": "Every person has the right to privacy, which includes the right not to have their person, home, or property searched without reasonable justification.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 31 guarantees the right to privacy, including protection against unreasonable searches.",
+    "article_num": 31,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 26,
+    "format": "mcq",
+    "prompt": "Which article guarantees freedom of conscience, religion, thought, belief, and opinion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 32"
+      },
+      {
+        "id": "b",
+        "text": "Article 33"
+      },
+      {
+        "id": "c",
+        "text": "Article 34"
+      },
+      {
+        "id": "d",
+        "text": "Article 36"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 32 protects freedom of conscience, religion, thought, belief, and opinion.",
+    "article_num": 32,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 27,
+    "format": "mcq",
+    "prompt": "Which article guarantees freedom of expression?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 33"
+      },
+      {
+        "id": "b",
+        "text": "Article 34"
+      },
+      {
+        "id": "c",
+        "text": "Article 35"
+      },
+      {
+        "id": "d",
+        "text": "Article 37"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 33 guarantees every person freedom of expression.",
+    "article_num": 33,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 28,
+    "format": "tf",
+    "prompt": "Every citizen has the right to free, fair, and regular elections based on universal suffrage.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 38(2) guarantees the right to free, fair, and regular elections based on universal suffrage.",
+    "article_num": 38,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 29,
+    "format": "mcq",
+    "prompt": "Which article deals with the family as the natural and fundamental unit of society?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 45"
+      },
+      {
+        "id": "b",
+        "text": "Article 44"
+      },
+      {
+        "id": "c",
+        "text": "Article 46"
+      },
+      {
+        "id": "d",
+        "text": "Article 53"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 45 recognises the family as the natural and fundamental unit of society and the basis of social order.",
+    "article_num": 45,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 30,
+    "format": "mcq",
+    "prompt": "Which article guarantees consumer rights?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 46"
+      },
+      {
+        "id": "b",
+        "text": "Article 43"
+      },
+      {
+        "id": "c",
+        "text": "Article 47"
+      },
+      {
+        "id": "d",
+        "text": "Article 41"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 46 guarantees consumers the right to goods and services of reasonable quality and protection of their interests.",
+    "article_num": 46,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 31,
+    "format": "tf",
+    "prompt": "Every person has the right to administrative action that is expeditious, efficient, lawful, reasonable, and procedurally fair.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 47 guarantees fair administrative action that is expeditious, efficient, lawful, reasonable, and procedurally fair.",
+    "article_num": 47,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 32,
+    "format": "mcq",
+    "prompt": "Which article guarantees access to justice and the right to have any dispute decided by a court?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 48"
+      },
+      {
+        "id": "b",
+        "text": "Article 50"
+      },
+      {
+        "id": "c",
+        "text": "Article 22"
+      },
+      {
+        "id": "d",
+        "text": "Article 49"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 48 guarantees access to justice for all persons and the right to have disputes decided in a fair and public hearing.",
+    "article_num": 48,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 33,
+    "format": "mcq",
+    "prompt": "Which article guarantees the right to a fair trial for every accused person?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 50"
+      },
+      {
+        "id": "b",
+        "text": "Article 49"
+      },
+      {
+        "id": "c",
+        "text": "Article 48"
+      },
+      {
+        "id": "d",
+        "text": "Article 51"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 50 guarantees every accused person the right to a fair trial.",
+    "article_num": 50,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 34,
+    "format": "tf",
+    "prompt": "Every person is entitled to a Kenyan passport if they are a citizen.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 12(1)(b) entitles every citizen to a Kenyan passport and identification documents issued by the State.",
+    "article_num": 12,
+    "chapter_num": 3,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 35,
+    "format": "mcq",
+    "prompt": "Which article provides for citizenship by birth?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 14"
+      },
+      {
+        "id": "b",
+        "text": "Article 13"
+      },
+      {
+        "id": "c",
+        "text": "Article 15"
+      },
+      {
+        "id": "d",
+        "text": "Article 16"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 14 defines who is a citizen by birth.",
+    "article_num": 14,
+    "chapter_num": 3,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 36,
+    "format": "tf",
+    "prompt": "Dual citizenship is permitted for Kenyan citizens in certain circumstances.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 16 allows Parliament to enact legislation on citizenship, and Article 78 addresses citizenship and public office; Kenya permits dual citizenship under the Citizenship Act implementing the Constitution.",
+    "article_num": 16,
+    "chapter_num": 3,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 37,
+    "format": "mcq",
+    "prompt": "Which article establishes the national values and principles of governance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 10"
+      },
+      {
+        "id": "b",
+        "text": "Article 19"
+      },
+      {
+        "id": "c",
+        "text": "Article 6"
+      },
+      {
+        "id": "d",
+        "text": "Article 249"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 10 binds all State organs, public officers, and all persons to the national values and principles of governance.",
+    "article_num": 10,
+    "chapter_num": 2,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 38,
+    "format": "mcq",
+    "prompt": "Which body is established as the supreme court of Kenya?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Supreme Court"
+      },
+      {
+        "id": "b",
+        "text": "The Court of Appeal"
+      },
+      {
+        "id": "c",
+        "text": "The High Court"
+      },
+      {
+        "id": "d",
+        "text": "The Constitutional Court"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 163 establishes the Supreme Court as the highest court in Kenya.",
+    "article_num": 163,
+    "chapter_num": 10,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 39,
+    "format": "tf",
+    "prompt": "Parliament consists of the National Assembly and the Senate.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 93 establishes Parliament as consisting of the National Assembly and the Senate.",
+    "article_num": 93,
+    "chapter_num": 8,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 40,
+    "format": "mcq",
+    "prompt": "Which article requires the State to enact and implement legislation to fulfil social and economic rights?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 21"
+      },
+      {
+        "id": "b",
+        "text": "Article 20"
+      },
+      {
+        "id": "c",
+        "text": "Article 22"
+      },
+      {
+        "id": "d",
+        "text": "Article 24"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 21 requires the State to put in place affirmative action programmes to ensure rights and freedoms are realised.",
+    "article_num": 21,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 41,
+    "format": "mcq",
+    "prompt": "Which article limits the rights in the Bill of Rights?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 24"
+      },
+      {
+        "id": "b",
+        "text": "Article 25"
+      },
+      {
+        "id": "c",
+        "text": "Article 23"
+      },
+      {
+        "id": "d",
+        "text": "Article 22"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 24 provides for limitation of rights and fundamental freedoms.",
+    "article_num": 24,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 42,
+    "format": "tf",
+    "prompt": "Land in Kenya belongs to the people of Kenya collectively as a nation, communities, and individuals.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 61(1) states that land in Kenya belongs to the people of Kenya collectively as a nation, as communities, and as individuals.",
+    "article_num": 61,
+    "chapter_num": 5,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 43,
+    "format": "mcq",
+    "prompt": "Which chapter deals with land and environment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chapter Five"
+      },
+      {
+        "id": "b",
+        "text": "Chapter Four"
+      },
+      {
+        "id": "c",
+        "text": "Chapter Six"
+      },
+      {
+        "id": "d",
+        "text": "Chapter Seven"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Chapter Five covers land and environment, including Articles 61–69.",
+    "article_num": 61,
+    "chapter_num": 5,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 44,
+    "format": "mcq",
+    "prompt": "Which article requires the State to protect and enhance intellectual property rights?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 40(5)"
+      },
+      {
+        "id": "b",
+        "text": "Article 41"
+      },
+      {
+        "id": "c",
+        "text": "Article 42"
+      },
+      {
+        "id": "d",
+        "text": "Article 46"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 40(5) requires the State to support, promote and protect intellectual property rights.",
+    "article_num": 40,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 45,
+    "format": "tf",
+    "prompt": "Every person has the right to assemble, demonstrate, picket, and present petitions to public authorities peaceably and unarmed.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 37 guarantees the right to assemble, demonstrate, picket, and present petitions peaceably and unarmed.",
+    "article_num": 37,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 46,
+    "format": "mcq",
+    "prompt": "Which article establishes the role of the National Assembly in representing the people?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 95"
+      },
+      {
+        "id": "b",
+        "text": "Article 96"
+      },
+      {
+        "id": "c",
+        "text": "Article 97"
+      },
+      {
+        "id": "d",
+        "text": "Article 94"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 95 describes the role of the National Assembly as representing the people of the constituencies and special interests.",
+    "article_num": 95,
+    "chapter_num": 8,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 47,
+    "format": "mcq",
+    "prompt": "Which article provides for the election of the President?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 138"
+      },
+      {
+        "id": "b",
+        "text": "Article 137"
+      },
+      {
+        "id": "c",
+        "text": "Article 136"
+      },
+      {
+        "id": "d",
+        "text": "Article 141"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 138 sets out the procedure for the election of the President.",
+    "article_num": 138,
+    "chapter_num": 9,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 48,
+    "format": "tf",
+    "prompt": "The Deputy President is the principal assistant of the President.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 147 establishes the Deputy President as the principal assistant of the President.",
+    "article_num": 147,
+    "chapter_num": 9,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 49,
+    "format": "mcq",
+    "prompt": "Which article establishes the Public Service?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 232"
+      },
+      {
+        "id": "b",
+        "text": "Article 226"
+      },
+      {
+        "id": "c",
+        "text": "Article 234"
+      },
+      {
+        "id": "d",
+        "text": "Article 249"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 232 sets out the values and principles of public service.",
+    "article_num": 232,
+    "chapter_num": 13,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 50,
+    "format": "mcq",
+    "prompt": "Which commission is responsible for managing elections in Kenya?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Independent Electoral and Boundaries Commission (IEBC)"
+      },
+      {
+        "id": "b",
+        "text": "Judicial Service Commission"
+      },
+      {
+        "id": "c",
+        "text": "Public Service Commission"
+      },
+      {
+        "id": "d",
+        "text": "Ethics and Anti-Corruption Commission"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 88 establishes the Independent Electoral and Boundaries Commission to conduct elections.",
+    "article_num": 88,
+    "chapter_num": 7,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 51,
+    "format": "tf",
+    "prompt": "Article 39 gives every citizen the right to enter, remain in, and reside anywhere in Kenya.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 39(3) guarantees every citizen the right to enter, remain in and reside anywhere in Kenya.",
+    "article_num": 39,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 52,
+    "format": "mcq",
+    "prompt": "Rights in Article 25 can be limited by Parliament during an emergency.",
+    "options": [
+      {
+        "id": "a",
+        "text": "False — they cannot be limited"
+      },
+      {
+        "id": "b",
+        "text": "True — with a two-thirds vote"
+      },
+      {
+        "id": "c",
+        "text": "True — by the President alone"
+      },
+      {
+        "id": "d",
+        "text": "True — by county assemblies"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 25 lists non-derogable rights that cannot be limited under any circumstance.",
+    "article_num": 25,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 53,
+    "format": "tf",
+    "prompt": "The Constitution recognises Kiswahili and English as the official languages of Kenya.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 120(1) provides that the official languages of Parliament are Kiswahili and English.",
+    "article_num": 120,
+    "chapter_num": 8,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 54,
+    "format": "mcq",
+    "prompt": "Which article creates the office of the Director of Public Prosecutions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 157"
+      },
+      {
+        "id": "b",
+        "text": "Article 156"
+      },
+      {
+        "id": "c",
+        "text": "Article 158"
+      },
+      {
+        "id": "d",
+        "text": "Article 155"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 157 establishes the office of the Director of Public Prosecutions.",
+    "article_num": 157,
+    "chapter_num": 9,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 55,
+    "format": "tf",
+    "prompt": "County governments have legislative authority through county assemblies.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 185 vests the legislative authority of a county in the county assembly.",
+    "article_num": 185,
+    "chapter_num": 11,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 56,
+    "format": "mcq",
+    "prompt": "Which article protects freedom and security of the person?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 29"
+      },
+      {
+        "id": "b",
+        "text": "Article 28"
+      },
+      {
+        "id": "c",
+        "text": "Article 30"
+      },
+      {
+        "id": "d",
+        "text": "Article 31"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 29 guarantees freedom and security of every person.",
+    "article_num": 29,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 57,
+    "format": "mcq",
+    "prompt": "Which article protects freedom of association?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 36"
+      },
+      {
+        "id": "b",
+        "text": "Article 37"
+      },
+      {
+        "id": "c",
+        "text": "Article 38"
+      },
+      {
+        "id": "d",
+        "text": "Article 33"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 36 guarantees freedom of association.",
+    "article_num": 36,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 58,
+    "format": "mcq",
+    "prompt": "Which article protects the language and cultural rights of minorities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 44"
+      },
+      {
+        "id": "b",
+        "text": "Article 45"
+      },
+      {
+        "id": "c",
+        "text": "Article 56"
+      },
+      {
+        "id": "d",
+        "text": "Article 43"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 44 guarantees language and culture rights.",
+    "article_num": 44,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 59,
+    "format": "mcq",
+    "prompt": "Which article requires the State to put in place affirmative action for minorities and marginalised groups?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 56"
+      },
+      {
+        "id": "b",
+        "text": "Article 54"
+      },
+      {
+        "id": "c",
+        "text": "Article 55"
+      },
+      {
+        "id": "d",
+        "text": "Article 57"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 56 requires affirmative action programmes for minorities and marginalised groups.",
+    "article_num": 56,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 60,
+    "format": "mcq",
+    "prompt": "Which article sets out the rights of persons with disabilities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 54"
+      },
+      {
+        "id": "b",
+        "text": "Article 53"
+      },
+      {
+        "id": "c",
+        "text": "Article 55"
+      },
+      {
+        "id": "d",
+        "text": "Article 56"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 54 guarantees persons with disabilities the right to be treated with dignity.",
+    "article_num": 54,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 61,
+    "format": "mcq",
+    "prompt": "Which article addresses the rights of the youth?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 55"
+      },
+      {
+        "id": "b",
+        "text": "Article 54"
+      },
+      {
+        "id": "c",
+        "text": "Article 53"
+      },
+      {
+        "id": "d",
+        "text": "Article 56"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 55 requires the State to take measures to ensure youth access opportunities in political, social, and economic spheres.",
+    "article_num": 55,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 62,
+    "format": "mcq",
+    "prompt": "Which article sets out the rights of older members of society?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 57"
+      },
+      {
+        "id": "b",
+        "text": "Article 56"
+      },
+      {
+        "id": "c",
+        "text": "Article 55"
+      },
+      {
+        "id": "d",
+        "text": "Article 54"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 57 guarantees older members of society the right to fully participate in society.",
+    "article_num": 57,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 63,
+    "format": "mcq",
+    "prompt": "Which article establishes the Leadership and Integrity chapter for public officers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 73"
+      },
+      {
+        "id": "b",
+        "text": "Article 75"
+      },
+      {
+        "id": "c",
+        "text": "Article 79"
+      },
+      {
+        "id": "d",
+        "text": "Article 80"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 73 sets out the authority and responsibilities of leadership.",
+    "article_num": 73,
+    "chapter_num": 6,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 64,
+    "format": "mcq",
+    "prompt": "Which article requires a State officer to behave in a manner that avoids conflict of interest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 75"
+      },
+      {
+        "id": "b",
+        "text": "Article 73"
+      },
+      {
+        "id": "c",
+        "text": "Article 76"
+      },
+      {
+        "id": "d",
+        "text": "Article 77"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 75 requires State officers to behave in a manner that avoids any conflict between personal interest and public duty.",
+    "article_num": 75,
+    "chapter_num": 6,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 65,
+    "format": "mcq",
+    "prompt": "Which article establishes the objects of the commissions and independent offices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Article 249"
+      },
+      {
+        "id": "b",
+        "text": "Article 248"
+      },
+      {
+        "id": "c",
+        "text": "Article 250"
+      },
+      {
+        "id": "d",
+        "text": "Article 252"
+      }
+    ],
+    "correct_answer": "a",
+    "explanation": "Article 249 sets out the objects of commissions and independent offices.",
+    "article_num": 249,
+    "chapter_num": 15,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 66,
+    "format": "tf",
+    "prompt": "Every person has inherent dignity and the right to have that dignity respected and protected.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 28 guarantees inherent dignity and the right to have that dignity respected.",
+    "article_num": 28,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 67,
+    "format": "tf",
+    "prompt": "Every person has freedom of conscience, which includes the right to change religion.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 32 protects freedom of conscience and religion, including the right to change religion.",
+    "article_num": 30,
+    "chapter_num": 4,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 68,
+    "format": "tf",
+    "prompt": "The State must eliminate processes and activities that degrade the environment.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 69 obliges the State to eliminate processes and activities that degrade the environment.",
+    "article_num": 69,
+    "chapter_num": 5,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 69,
+    "format": "tf",
+    "prompt": "The electoral system shall comply with the principle of universal suffrage based on the aspiration for fair representation.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 81 sets out the general principles for the electoral system.",
+    "article_num": 81,
+    "chapter_num": 7,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 70,
+    "format": "tf",
+    "prompt": "The President may serve a maximum of two five-year terms.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 142 limits presidential terms; each term is five years under Article 136.",
+    "article_num": 143,
+    "chapter_num": 9,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 71,
+    "format": "tf",
+    "prompt": "The Judiciary is subject only to the Constitution and the law.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 160(1) provides that in exercising judicial authority, the Judiciary is subject only to the Constitution and the law.",
+    "article_num": 160,
+    "chapter_num": 10,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 72,
+    "format": "tf",
+    "prompt": "Government at either level must perform its functions and exercise its powers in a manner that respects the functional and institutional integrity of the other level.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 189 requires cooperation between national and county governments.",
+    "article_num": 189,
+    "chapter_num": 11,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 73,
+    "format": "tf",
+    "prompt": "Revenue raised nationally shall be shared equitably among national and county governments.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 203 sets out the criteria for equitable sharing of revenue.",
+    "article_num": 203,
+    "chapter_num": 12,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 74,
+    "format": "tf",
+    "prompt": "An Act of Parliament must provide for a system of financial control for public finances.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 226 requires an Act of Parliament to provide for financial control over public finances.",
+    "article_num": 226,
+    "chapter_num": 12,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  },
+  {
+    "id": 75,
+    "format": "tf",
+    "prompt": "National security shall be pursued in compliance with the law and with the utmost respect for the rule of law, democracy, and human rights.",
+    "options": null,
+    "correct_answer": "true",
+    "explanation": "Article 238 requires national security to be pursued with respect for human rights and the rule of law.",
+    "article_num": 238,
+    "chapter_num": 14,
+    "article_hash": "",
+    "difficulty": 2,
+    "status": "approved"
+  }
+]

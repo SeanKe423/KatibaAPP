@@ -53,6 +53,81 @@ CREATE TABLE IF NOT EXISTS sync_log (
 CREATE INDEX IF NOT EXISTS idx_articles_current ON articles (frbr_uri, is_current) WHERE is_current = TRUE;
 CREATE INDEX IF NOT EXISTS idx_articles_lookup ON articles (chapter_num, article_num) WHERE is_current = TRUE;
 CREATE INDEX IF NOT EXISTS idx_amendments_unnotified ON amendment_history (notified) WHERE notified = FALSE;
+
+-- Quiz / Play mode
+CREATE TABLE IF NOT EXISTS quiz_questions (
+  id              SERIAL PRIMARY KEY,
+  format          TEXT NOT NULL CHECK (format IN ('mcq', 'tf', 'fill')),
+  prompt          TEXT NOT NULL,
+  options         JSONB,
+  correct_answer  TEXT NOT NULL,
+  explanation     TEXT NOT NULL,
+  article_num     INTEGER NOT NULL,
+  chapter_num     INTEGER NOT NULL,
+  article_hash    TEXT NOT NULL DEFAULT '',
+  difficulty      SMALLINT DEFAULT 2,
+  status          TEXT NOT NULL DEFAULT 'draft' CHECK (status IN ('draft', 'approved', 'rejected')),
+  prompt_hash     TEXT NOT NULL DEFAULT '',
+  created_at      TIMESTAMPTZ DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS daily_challenges (
+  challenge_date  DATE PRIMARY KEY,
+  question_ids    INTEGER[] NOT NULL,
+  created_at      TIMESTAMPTZ DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS players (
+  id              UUID PRIMARY KEY,
+  display_name    TEXT,
+  created_at      TIMESTAMPTZ DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS quiz_sessions (
+  id              UUID PRIMARY KEY,
+  mode            TEXT NOT NULL CHECK (mode IN ('daily', 'friend')),
+  challenge_code  CHAR(6),
+  challenge_date  DATE,
+  question_ids    INTEGER[] NOT NULL,
+  host_player_id  UUID REFERENCES players(id),
+  status          TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active', 'completed', 'expired')),
+  expires_at      TIMESTAMPTZ,
+  created_at      TIMESTAMPTZ DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS quiz_session_players (
+  session_id      UUID NOT NULL REFERENCES quiz_sessions(id) ON DELETE CASCADE,
+  player_id       UUID NOT NULL REFERENCES players(id) ON DELETE CASCADE,
+  score           SMALLINT,
+  started_at      TIMESTAMPTZ DEFAULT NOW(),
+  completed_at    TIMESTAMPTZ,
+  PRIMARY KEY (session_id, player_id)
+);
+
+CREATE TABLE IF NOT EXISTS quiz_answers (
+  id              SERIAL PRIMARY KEY,
+  session_id      UUID NOT NULL REFERENCES quiz_sessions(id) ON DELETE CASCADE,
+  player_id       UUID NOT NULL REFERENCES players(id) ON DELETE CASCADE,
+  question_id     INTEGER NOT NULL REFERENCES quiz_questions(id),
+  chosen_answer   TEXT NOT NULL,
+  is_correct      BOOLEAN NOT NULL,
+  answered_at     TIMESTAMPTZ DEFAULT NOW(),
+  UNIQUE (session_id, player_id, question_id)
+);
+
+CREATE TABLE IF NOT EXISTS player_play_log (
+  player_id       UUID NOT NULL REFERENCES players(id) ON DELETE CASCADE,
+  played_date     DATE NOT NULL,
+  session_id      UUID NOT NULL REFERENCES quiz_sessions(id) ON DELETE CASCADE,
+  PRIMARY KEY (player_id, played_date)
+);
+
+CREATE INDEX IF NOT EXISTS idx_quiz_questions_status ON quiz_questions (status, format);
+CREATE INDEX IF NOT EXISTS idx_quiz_questions_article ON quiz_questions (article_num);
+CREATE INDEX IF NOT EXISTS idx_quiz_questions_approved ON quiz_questions (id) WHERE status = 'approved';
+CREATE UNIQUE INDEX IF NOT EXISTS idx_quiz_sessions_active_code ON quiz_sessions (challenge_code) WHERE status = 'active' AND challenge_code IS NOT NULL;
+CREATE INDEX IF NOT EXISTS idx_quiz_sessions_code ON quiz_sessions (challenge_code);
+CREATE INDEX IF NOT EXISTS idx_player_play_log_player ON player_play_log (player_id, played_date DESC);
 `;
 
 async function setup() {
@@ -62,7 +137,8 @@ async function setup() {
     console.log("✓ Schema created successfully.");
     console.log("\nNext steps:");
     console.log("  1. npm run dev     ← start the app (works immediately with hardcoded data)");
-    console.log("  2. Add LAWS_AFRICA_TOKEN to .env.local to enable live syncing");
+    console.log("  2. npm run seed-quiz-bank  ← load quiz questions (optional)");
+    console.log("  3. Add LAWS_AFRICA_TOKEN to .env.local to enable live syncing");
   } catch (err) {
     console.error("Error:", err.message);
     console.log("\nNote: The app works without a database using hardcoded constitution data.");
